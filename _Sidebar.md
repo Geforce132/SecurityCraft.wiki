@@ -1,4 +1,4 @@
-[Home](https://github.com/Geforce132/SecurityCraft/wiki)
+[**Home**](https://github.com/Geforce132/SecurityCraft/wiki)
 
 ---
 
