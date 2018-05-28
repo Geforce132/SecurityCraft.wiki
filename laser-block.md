@@ -1,0 +1,1 @@
+# emits a brief Redstone signal.
