@@ -3,6 +3,7 @@
 ---
 
 # Blocks
+[**Mines**](https://github.com/Geforce132/SecurityCraft/wiki/Mines)
 
 ---
 
