@@ -1,1 +1,0 @@
-## if less then five blocks of each other. a laser will appear and emit a 15 block Redstone signal when walked through
