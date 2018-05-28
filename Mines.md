@@ -1,0 +1,1 @@
+Mines are basic anti-personnel devices that explode when a player or mob steps on them. They can be disabled by right-clicked them with wire cutters, and reactivated by right-clicking them with flint-and-steel. You can also bind them to a Mine Remote Access Tool, which allows for remote detonation, activation, and deactivation.
