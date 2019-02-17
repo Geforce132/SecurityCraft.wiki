@@ -4,7 +4,7 @@
 
 # Blocks
 [**Mines**](https://github.com/Geforce132/SecurityCraft/wiki/Mines)
-
+[**Lasers**](https://github.com/Geforce132/SecurityCraft/wiki/Laser-Blocks)
 ---
 
 # Items
