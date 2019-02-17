@@ -7,7 +7,7 @@
 [**Lasers**](https://github.com/Geforce132/SecurityCraft/wiki/Laser-Blocks)
 ---
 
-# Items **Section Coming soon**
+# Items 
 ---
-
+**Section Coming soon**
 # Other functionality
