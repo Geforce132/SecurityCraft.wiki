@@ -1,17 +1,14 @@
 [**Home**](https://github.com/Geforce132/SecurityCraft/wiki)
 
----
-
 # Blocks
-[**Mines**](https://github.com/Geforce132/SecurityCraft/wiki/Mines)
+[[**Mines**|Mines]]
 
-[**Lasers**](https://github.com/Geforce132/SecurityCraft/wiki/Laser-Blocks)
+[[**Laser Block**|Laser Block]]
 
-[**Cages**](https://github.com/Geforce132/SecurityCraft/wiki/Cages)
-
----
+[[**Cage Trap**|Cage Trap]]
 
 # Items 
----
+
 **Section Coming soon**
+
 # Other functionality
