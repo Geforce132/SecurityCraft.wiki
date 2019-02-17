@@ -8,7 +8,7 @@
 ---
 
 # Items
-
+[**Section Coming soon**]
 ---
 
 # Other functionality
