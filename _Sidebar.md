@@ -8,7 +8,7 @@
 [**Cage Trap**](https://github.com/Geforce132/SecurityCraft/wiki/Cage+Trap)
 
 # Items 
+[**Fake water/lava**](https://github.com/Geforce132/SecurityCraft/wiki/Fake-Lava--Fake-water)
 
-**Section Coming soon**
 
 # Other functionality
