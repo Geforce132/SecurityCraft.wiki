@@ -1,1 +1,0 @@
-![Thanks for reading!](https://i.imgur.com/bxq1Uy0.png)
