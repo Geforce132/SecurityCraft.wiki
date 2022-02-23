@@ -1,0 +1,23 @@
+The keypad is used by placing the keypad, rightclicking it, and setting a numerical passcode. Once the keycode is set, rightclicking the keypad will allow you to enter the code. If it's correct, the keypad will emit redstone power for three seconds.
+
+## Recipe
+
+Place down a Frame and rightclick it with a Key Panel.
+
+## Universal Block Modifier Options
+
+- Should the keypad remain active and unlocked?
+- Does this keypad send a message upon activation (when using allowlist/denylist modules)?
+- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second)
+
+## Accepted Modules
+
+- Adding an allowlist module to a keypad will allow listed players to use the block without knowing the code.
+- Adding a denylist module to a keypad will ban listed players from interacting with the block.
+- Adding a disguise module to a keypad will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
+
+## Properties
+
+- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Password protected: This block can only be used if a password set by the owner is correctly entered.
+- Lockable: This block can be locked with a Sonic Security System.

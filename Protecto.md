@@ -1,0 +1,15 @@
+The protecto, inspired by the enemy from the game "Megaman: Battle Network 2" made by Capcom, will attack any mob in a 10-block radius with lightning bolts every 10 seconds while it's raining or snowing with a clear view of the sky.
+
+## Recipe
+
+![Recipe](resources/protecto.png)
+
+## Accepted Modules
+
+- Adding an allowlist module to a protecto will allow listed players to walk into the range of the protecto without being targeted.
+- Adding a speed module to a protecto will allow it to attack twice as fast.
+- Adding a disguise module to a protecto will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
+
+## Properties
+
+- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

@@ -1,0 +1,19 @@
+The username logger will log any player's name within 3 blocks when it is powered by redstone.
+
+## Recipe
+
+![Recipe](resources/username_logger.png)
+
+## Universal Block Modifier Options
+
+- The range in blocks in which the username logger searches for players.
+
+## Accepted Modules
+
+- Adding a disguise module to a username logger will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
+- Adding an allowlist module to a Username Logger will prevent the listed players from being logged.
+
+## Properties
+
+- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Lockable: This block can be locked with a Sonic Security System.

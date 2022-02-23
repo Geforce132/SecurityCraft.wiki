@@ -1,0 +1,23 @@
+The inventory scanner is used by placing two scanners a block apart, facing each other. When placed correctly, a laser field should spawn between them. When a player walks through this field, any blocks or items present in the scanner's GUI that are also present in the player's inventory will either be deleted or a redstone signal will be emitted, depending on the scanner's setting.
+
+## Recipe
+
+![Recipe](resources/inventory_scanner.png)
+
+## Universal Block Modifier Options
+
+- Should the inventory scanner fields created by this scanner be horizontal?
+- Should the inventory scanner's fields solidify when a prohibited item is detected?
+
+## Accepted Modules
+
+- Adding an allowlist module to an inventory scanner will allow listed players to walk through the scanning field without checking their inventory.
+- Adding a smart module to an inventory scanner will make the scanner check for enchantments and other metadata changes when scanning inventories.
+- Adding a storage module will allow the scanner to store the items it finds while something passes through the field in a built-in inventory.
+- Adding a disguise module to an inventory scanner will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
+- Adding a redstone module to an inventory scanner will cause it to emit a redstone signal whenever a listed item is found when something passes through its field.
+
+## Properties
+
+- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Lockable: This block can be locked with a Sonic Security System.
