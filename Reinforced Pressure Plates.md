@@ -1,8 +1,8 @@
-The Reinforced Pressure Plates can only be activated by their owner or players on the allowlist.
+The reinforced pressure plates can only be activated by their owner or players on the allowlist.
 
 ## Recipe
 
-![Recipe](resources/reinforced_stone_pressure_plate.png)
+![Recipe](resources/reinforced_pressure_plates.gif)
 
 ## Accepted Modules
 

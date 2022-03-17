@@ -1,8 +1,8 @@
-The Secret Sign works like a vanilla sign, with the slight difference that only the owner of the sign and players on the allowlist can interact with, and view the text on it. Make sure noone can break the block it's placed on!
+The Secret Sign works like a vanilla sign, with the slight difference that only the owner of the sign and players on the allowlist can interact with, and view the text on it. Make sure no one can break the block it's placed on!
 
 ## Recipe
 
-![Recipe](resources/secret_oak_sign.png)
+![Recipe](resources/secret_signs.gif)
 
 ## Universal Block Modifier Options
 

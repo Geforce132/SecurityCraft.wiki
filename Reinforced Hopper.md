@@ -2,7 +2,7 @@ The Reinforced Hopper is the only block that can be used to extract items out of
 
 ## Recipe
 
-![Recipe](resources/reinforced_hopper.png)
+Any reinforced block can be crafted as follows, if not otherwise specified in this book. Place down the vanilla equivalent (e.g. Reinforced Stone -> Stone) and break it with a Universal Block Reinforcer, or rightclick the Universal Block Reinforcer, put it into the slot and close the GUI.
 
 ## Accepted Modules
 

@@ -1,8 +1,8 @@
-Block mines are standard mines. Walking into it or mining it will cause it to explode. Replace the Dirt in this recipe with Cobblestone, Diamond Ore, Furnace, Gravel, Sand, or Stone for those variations.
+Block mines are mines disguised as a different block. Walking into, or mining one of them, will cause it to explode. This is not the case for the owner of the block mine.
 
 ## Recipe
 
-![Recipe](resources/dirt_mine.png)
+![Recipe](resources/block_mines.gif)
 
 ## Properties
 

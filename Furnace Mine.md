@@ -1,8 +1,8 @@
-Furnace mines are just like the standard mines, except it only explodes when you rightclick it.
+Furnace mines function just like the standard mines, except they only explode when rightclicked or broken by someone other than the owner.
 
 ## Recipe
 
-![Recipe](resources/furnace_mine.png)
+![Recipe](resources/furnace_mine.gif)
 
 ## Properties
 

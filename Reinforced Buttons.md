@@ -1,8 +1,8 @@
-The Reinforced Buttons can only be activated by their owner or players on the allowlist.
+The reinforced buttons can only be activated by their owner or players on the allowlist.
 
 ## Recipe
 
-![Recipe](resources/reinforced_stone_button.png)
+![Recipe](resources/reinforced_buttons.gif)
 
 ## Accepted Modules
 
