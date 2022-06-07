@@ -2,4 +2,4 @@ The fake water acts the same as water, except it hurts you, more so than lava, w
 
 ## Recipe
 
-![Recipe](resources/fake_water_bucket.png)
+The Fake Water Bucket is created in the brewing stand, by putting any harming potion into the top slot, and up to three water buckets in the bottom slots.
