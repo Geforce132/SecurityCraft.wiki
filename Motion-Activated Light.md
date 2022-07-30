@@ -6,7 +6,8 @@ The motion-activated light will emit a light, similar to a redstone lamp, when a
 
 ## Universal Block Modifier Options
 
-- How far will the light detect an entity?
+- Search radius: How far will the light detect an entity?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Properties
 

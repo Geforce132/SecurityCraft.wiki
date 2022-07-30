@@ -6,9 +6,10 @@ Place down a Frame and rightclick it with a Key Panel.
 
 ## Universal Block Modifier Options
 
-- Should the keypad remain active and unlocked?
-- Does this keypad send a message upon activation (when using allowlist/denylist modules)?
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second)
+- Is always active: Should the keypad remain active and unlocked?
+- Message: Does this keypad send a message upon activation (when using allowlist/denylist modules)?
+- Signal length: How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second)
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

@@ -6,8 +6,9 @@ The inventory scanner is used by placing two scanners a block apart, facing each
 
 ## Universal Block Modifier Options
 
-- Should the inventory scanner fields created by this scanner be horizontal?
-- Should the inventory scanner's fields solidify when a prohibited item is detected?
+- Horizontal: Should the inventory scanner fields created by this scanner be horizontal?
+- Solidify Fields: Should the inventory scanner's fields solidify when a prohibited item is detected?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

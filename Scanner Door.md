@@ -6,8 +6,9 @@ The Scanner Door acts like a Retinal Scanner combined with a Reinforced Iron Doo
 
 ## Universal Block Modifier Options
 
-- Does this scanner door send a message upon activation?
-- How long should the door stay open? (In Ticks, 20 ticks = 1 second. Set to 0 to have the door stay open)
+- Message: Does this scanner door send a message upon activation?
+- Time until closing: How long should the door stay open? (In Ticks, 20 ticks = 1 second. Set to 0 to have the door stay open)
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

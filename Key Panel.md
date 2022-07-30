@@ -6,9 +6,10 @@ The key panel can be placed down for a smaller, waterloggable version of the key
 
 ## Universal Block Modifier Options
 
-- Should the key panel remain active and unlocked?
-- Does this key panel send a message upon activation (when using allowlist/denylist modules)?
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second)
+- Is always active: Should the key panel remain active and unlocked?
+- Message: Does this key panel send a message upon activation (when using allowlist/denylist modules)?
+- Signal length: How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second)
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

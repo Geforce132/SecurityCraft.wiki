@@ -6,7 +6,8 @@ The cage trap will spawn a 'cage' around any player who touches it, except for t
 
 ## Universal Block Modifier Options
 
-- Should this cage trap capture hostile mobs and players, or only players?
+- Capture mobs: Should this cage trap capture hostile mobs and players, or only players?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

@@ -6,7 +6,7 @@ Claymores explode one second after a mob or player walks within 5 blocks in fron
 
 ## Universal Block Modifier Options
 
-- From how many blocks can the claymore be tripped from?
+- Range: From how many blocks can the claymore be tripped from?
 
 ## Properties
 

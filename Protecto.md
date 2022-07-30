@@ -4,6 +4,10 @@ The protecto, inspired by the enemy from the game "Megaman: Battle Network 2" ma
 
 ![Recipe](resources/protecto.png)
 
+## Universal Block Modifier Options
+
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+
 ## Accepted Modules
 
 - Adding an allowlist module to a protecto will allow listed players to walk into the range of the protecto without being targeted.

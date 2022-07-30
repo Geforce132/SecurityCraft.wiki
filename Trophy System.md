@@ -4,6 +4,10 @@ The trophy system, inspired by the gadget first seen in "Call of Duty: Modern Wa
 
 ![Recipe](resources/trophy_system.png)
 
+## Universal Block Modifier Options
+
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+
 ## Accepted Modules
 
 - Adding a smart module to a Trophy System will allow you to configure which projectile types the Trophy System is allowed to target.

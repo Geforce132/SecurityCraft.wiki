@@ -6,7 +6,7 @@ The Secret Sign works like a vanilla sign, with the slight difference that only 
 
 ## Universal Block Modifier Options
 
-- Should the text of the secret sign only be visible to the owner and players on the allowlist?
+- Secret: Should the text of the secret sign only be visible to the owner and players on the allowlist?
 
 ## Accepted Modules
 

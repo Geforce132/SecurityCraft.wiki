@@ -6,7 +6,8 @@ The username logger will log any player's name within 3 blocks when it is powere
 
 ## Universal Block Modifier Options
 
-- The range in blocks in which the username logger searches for players.
+- Search radius: The range in blocks in which the username logger searches for players.
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

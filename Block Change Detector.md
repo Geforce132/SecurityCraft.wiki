@@ -6,8 +6,9 @@ The Block Change Detector detects players breaking and/or placing blocks in its 
 
 ## Universal Block Modifier Options
 
-- How long should the redstone signal after detecting a block change be? (In ticks, 20 ticks = 1 second)
-- How far away should the detector be able to detect block changes by players?
+- Signal length: How long should the redstone signal after detecting a block change be? (In ticks, 20 ticks = 1 second)
+- Detection radius: How far away should the detector be able to detect block changes by players?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

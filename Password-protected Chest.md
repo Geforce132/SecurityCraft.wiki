@@ -6,7 +6,7 @@ Place down a Chest and rightclick it with a Key Panel.
 
 ## Universal Block Modifier Options
 
-- Does this chest send a message upon activation (when using allowlist/denylist modules)?
+- Message: Does this chest send a message upon activation (when using allowlist/denylist modules)?
 
 ## Accepted Modules
 

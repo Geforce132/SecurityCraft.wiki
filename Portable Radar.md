@@ -6,10 +6,10 @@ The portable radar will send the owner a chat message whenever a player is insid
 
 ## Universal Block Modifier Options
 
-- The radius the radar searches in.
-- The rate at which the radar searches at.
-- Should the radar repeat the message as long as someone is in its radius?
-- Should the Portable Radar search for any players?
+- Search radius: The radius the radar searches in.
+- Search delay: The rate at which the radar searches at. sec.
+- Repeat message: Should the radar repeat the message as long as someone is in its radius?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

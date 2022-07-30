@@ -6,7 +6,8 @@ The I.M.S., or Intelligent Munitions System, is a refillable mine holding up to 
 
 ## Universal Block Modifier Options
 
-- How many blocks away can the I.M.S. detect potential targets from?
+- Range: How many blocks away can the I.M.S. detect potential targets from?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

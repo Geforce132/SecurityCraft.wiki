@@ -6,7 +6,8 @@ Place down a Furnace and rightclick it with a Key Panel.
 
 ## Universal Block Modifier Options
 
-- Does this furnace send a message upon activation (when using allowlist/denylist modules)?
+- Message: Does this furnace send a message upon activation (when using allowlist/denylist modules)?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

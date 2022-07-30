@@ -6,8 +6,8 @@ The alarm will emit a siren sound effect and flash red whenever it is powered by
 
 ## Universal Block Modifier Options
 
-- How many blocks away can the alarm sound be heard?
-- If an alarm is activated, how many seconds in-between alarm sounds effects?
+- Range: How many blocks away can the alarm sound be heard?
+- Delay: If an alarm is activated, how many seconds in-between alarm sounds effects?
 
 ## Properties
 

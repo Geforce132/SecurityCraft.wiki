@@ -6,9 +6,10 @@ The security camera allows you to view the nearby area from its position. Simply
 
 ## Universal Block Modifier Options
 
-- The speed at which the camera rotates.
-- Should the camera rotate?
-- Custom, static angle
+- Rotation speed: The speed at which the camera rotates.
+- Should rotate: Should the camera rotate?
+- Rotation: Custom, static angle
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

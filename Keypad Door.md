@@ -6,8 +6,9 @@ The Keypad Door acts like a Keypad combined with a Reinforced Iron Door, where a
 
 ## Universal Block Modifier Options
 
-- Does this keypad door send a message upon activation (when using allowlist/denylist modules)?
-- How long should the door stay open? (In Ticks, 20 ticks = 1 second. Set to 0 to have the door stay open)
+- Message: Does this keypad door send a message upon activation (when using allowlist/denylist modules)?
+- Signal length: How long should the door stay open? (In Ticks, 20 ticks = 1 second. Set to 0 to have the door stay open)
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 

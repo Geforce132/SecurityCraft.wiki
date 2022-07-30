@@ -1,4 +1,4 @@
-The Secret Sign works like a vanilla sign, with the slight difference that only the owner of the sign and players on the allowlist can interact with, and view the text on it. Make sure no one can break the block it's placed on!
+Keycards can be linked to Keycard Readers in order to open them. To reset the settings on keycard, put it into a crafting table. See the Keycard Reader's manual page for more information.
 
 ## Recipe
 

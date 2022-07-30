@@ -6,7 +6,7 @@ The laser block is used by putting two of them within five blocks of each other.
 
 ## Universal Block Modifier Options
 
-- Should the laser be enabled?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
 
 ## Accepted Modules
 
