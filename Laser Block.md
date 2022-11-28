@@ -1,4 +1,4 @@
-The laser block is used by putting two of them within five blocks of each other. When the blocks are placed correctly, a laser should form between them. Whenever a player walks through the laser, both the laser blocks will emit a 15-block redstone signal.
+The laser block is used by putting two of them within five blocks of each other. When the blocks are placed correctly, a laser should form between them.
 
 ## Recipe
 
@@ -13,6 +13,7 @@ The laser block is used by putting two of them within five blocks of each other.
 - Adding a harming module to a laser block will cause players to take damage if they step through the lasers.
 - Adding an allowlist module to a laser block will allow listed players to walk through the lasers without emitting a redstone signal.
 - Adding a disguise module to a laser block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
+- Adding a redstone module to a laser block will cause it to emit a 15-block redstone signal when a mob or player walks through the laser.
 
 ## Properties
 

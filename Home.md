@@ -1,6 +1,6 @@
 # SecurityCraft Wiki
 
-This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.3 for Minecraft 1.19.1, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
+This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.4 for Minecraft 1.19.2, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
 All the information in this wiki can also be found in the ingame SecurityCraft Manual. You can get it by crafting a book together with iron bars. Do note, that it may visualize some information (like recipes) better than this wiki.
 
 ## Pages
@@ -22,6 +22,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Crystal Quartz|Crystal Quartz]]
 - [[Denylist Module|Denylist Module]]
 - [[Disguise Module|Disguise Module]]
+- [[Display Cases|Display Cases]]
 - [[Electrified Iron Fence|Electrified Iron Fence]]
 - [[Electrified Iron Fence Gate|Electrified Iron Fence Gate]]
 - [[Fake Lava Bucket|Fake Lava Bucket]]
@@ -59,6 +60,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Reinforced Lever|Reinforced Lever]]
 - [[Reinforced Pressure Plates|Reinforced Pressure Plates]]
 - [[Retinal Scanner|Retinal Scanner]]
+- [[Rift Stabilizer|Rift Stabilizer]]
 - [[Scanner Door|Scanner Door]]
 - [[Secret Signs|Secret Signs]]
 - [[Security Camera|Security Camera]]

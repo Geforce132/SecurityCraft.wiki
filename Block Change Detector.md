@@ -15,7 +15,7 @@ The Block Change Detector detects players breaking and/or placing blocks in its 
 - Adding a disguise module to a block change detector will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 - Adding an allowlist module to a block change detector will allow listed players to place/break blocks in the block's vicinity, without getting logged. They will also be able to view all logged entries, however they cannot clear them, or change the block's settings.
 - Adding a smart module to a block change detector allows it to only log changes of one specific type of block. The block can be set in the GUI.
-- Adding a redstone module to a block change detector makes it emit a redstone signal each time it detectes a block was changed by a player in its vicinity.
+- Adding a redstone module to a block change detector makes it emit a redstone signal each time it detects a block was changed by a player in its vicinity.
 
 ## Properties
 
