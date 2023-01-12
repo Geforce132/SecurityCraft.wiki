@@ -8,6 +8,7 @@ The cage trap will spawn a 'cage' around any player who touches it, except for t
 
 - Capture mobs: Should this cage trap capture hostile mobs and players, or only players?
 - Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+- Ignore Owner: Should this block ignore its owner, meaning any functionality it has will not work for the owner?
 
 ## Accepted Modules
 

@@ -8,6 +8,7 @@ The username logger will log any player's name within 3 blocks when it is powere
 
 - Search radius: The range in blocks in which the username logger searches for players.
 - Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+- Ignore Owner: Should this block ignore its owner, meaning any functionality it has will not work for the owner?
 
 ## Accepted Modules
 

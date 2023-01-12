@@ -8,11 +8,14 @@ The Display Case can display one item, similar to a vanilla item frame, although
 
 - Message: Does this case send a message upon activation (when using allowlist/denylist modules)?
 - Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+- Cooldown: How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module)
 
 ## Accepted Modules
 
 - Adding an allowlist module to a display case will allow listed players to open it without knowing the code.
 - Adding a denylist module to a display case will ban listed players from interacting with the block.
+- Adding a smart module to a block that requires a passcode will result in a cooldown being applied after an incorrect code has been entered. During that time, no new code can be entered.
+- Adding a harming module to a block that requires a passcode will result in the player getting damaged, if they enter an incorrect code.
 
 ## Properties
 

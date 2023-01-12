@@ -10,11 +10,14 @@ The key panel can be placed down for a smaller, waterloggable version of the key
 - Message: Does this key panel send a message upon activation (when using allowlist/denylist modules)?
 - Signal length: How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second)
 - Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+- Cooldown: How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module)
 
 ## Accepted Modules
 
 - Adding an allowlist module to a key panel  will allow listed players to use the block without knowing the code.
 - Adding a denylist module to a key panel will ban listed players from interacting with the block.
+- Adding a smart module to a block that requires a passcode will result in a cooldown being applied after an incorrect code has been entered. During that time, no new code can be entered.
+- Adding a harming module to a block that requires a passcode will result in the player getting damaged, if they enter an incorrect code.
 
 ## Properties
 

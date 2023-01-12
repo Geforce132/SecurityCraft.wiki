@@ -9,6 +9,7 @@ The Rift Stabilizer detects and prevents teleportation attempts by entities in i
 - Signal length: How long should the redstone signal after detecting a teleportation attempt be? (In ticks, 20 ticks = 1 second)
 - Detection radius: How far away should the Rift Stabilizer be able to prevent teleportation attempts?
 - Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+- Ignore Owner: Should this block ignore its owner, meaning any functionality it has will not work for the owner?
 
 ## Accepted Modules
 
