@@ -7,7 +7,12 @@ The alarm will emit a siren sound effect and flash red whenever it is powered by
 ## Universal Block Modifier Options
 
 - Range: How many blocks away can the alarm sound be heard?
-- Delay: If an alarm is activated, how many seconds in-between alarm sounds effects?
+- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
+- Reset Cooldown: Should the cooldown between alarm sounds be reset when the alarm is powered on, meaning the sound is always played immediately?
+
+## Accepted Modules
+
+- Adding a smart module to an alarm will allow you to select which sound the alarm plays when it is activated.
 
 ## Properties
 

@@ -1,4 +1,4 @@
-The Reinforced Hopper is the only block that can be used to extract items out of a password protected chest if both are owned by the same player. It will otherwise act like a vanilla hopper.
+The Reinforced Hopper is the only block that can be used to extract items out of a password protected chest or barrel if both are owned by the same player. It will otherwise act like a vanilla hopper.
 
 ## Recipe
 

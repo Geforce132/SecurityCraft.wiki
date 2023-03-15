@@ -1,4 +1,4 @@
-The inventory scanner is used by placing two scanners a block apart, facing each other. When placed correctly, a laser field should spawn between them. When a player walks through this field, any blocks or items present in the scanner's GUI that are also present in the player's inventory will either be deleted or a redstone signal will be emitted, depending on the scanner's setting.
+The inventory scanner is used by placing two scanners a block apart, facing each other. When placed correctly, a laser field should appear between them. Once they are placed, right-click either scanner to add prohibited items that should be detected. When a player walks between the scanners while carrying a prohibited item, different actions will be performed based on what modules are installed in the scanners.
 
 ## Recipe
 

@@ -15,6 +15,7 @@ The laser block is used by putting two of them within five blocks of each other.
 - Adding an allowlist module to a laser block will allow listed players to walk through the lasers without emitting a redstone signal.
 - Adding a disguise module to a laser block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 - Adding a redstone module to a laser block will cause it to emit a 15-block redstone signal when a mob or player walks through the laser.
+- Adding a smart module to a laser block will allow to turn off the laser for specific sides of the block.
 
 ## Properties
 

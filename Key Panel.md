@@ -1,4 +1,4 @@
-The key panel can be placed down for a smaller, waterloggable version of the keypad. It is also used in the crafting recipes of keypads, password-protected chests, and password-protected furnaces.
+The key panel can be placed down for a smaller, waterloggable version of the keypad. It is also used in the crafting recipes of keypads, password-protected chests, password-protected barrels and password-protected furnaces.
 
 ## Recipe
 
@@ -14,7 +14,7 @@ The key panel can be placed down for a smaller, waterloggable version of the key
 
 ## Accepted Modules
 
-- Adding an allowlist module to a key panel  will allow listed players to use the block without knowing the code.
+- Adding an allowlist module to a key panel will allow listed players to use the block without knowing the code.
 - Adding a denylist module to a key panel will ban listed players from interacting with the block.
 - Adding a smart module to a block that requires a passcode will result in a cooldown being applied after an incorrect code has been entered. During that time, no new code can be entered.
 - Adding a harming module to a block that requires a passcode will result in the player getting damaged, if they enter an incorrect code.

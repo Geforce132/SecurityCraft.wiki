@@ -1,6 +1,6 @@
 # SecurityCraft Wiki
 
-This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.5 for Minecraft 1.19.3, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
+This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.6 for Minecraft 1.19.3, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
 All the information in this wiki can also be found in the ingame SecurityCraft Manual. You can get it by crafting a book together with iron bars. Do note, that it may visualize some information (like recipes) better than this wiki.
 
 ## Pages
@@ -43,6 +43,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Mine Remote Access Tool|Mine Remote Access Tool]]
 - [[Motion-Activated Light|Motion-Activated Light]]
 - [[Panic Button|Panic Button]]
+- [[Password-protected Barrel|Password-protected Barrel]]
 - [[Password-protected Blast Furnace|Password-protected Blast Furnace]]
 - [[Password-protected Chest|Password-protected Chest]]
 - [[Password-protected Furnace|Password-protected Furnace]]
