@@ -6,7 +6,7 @@ The reinforced pressure plates can only be activated by their owner or players o
 
 ## Accepted Modules
 
-- Adding an allowlist module to a Reinforced Stone Pressure Plate will allow listed players to activate it.
+- module.securitycraft.reinforced_stone_pressure_plate.whitelist_module.description
 
 ## Properties
 

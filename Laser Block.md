@@ -6,8 +6,8 @@ The laser block is used by putting two of them within five blocks of each other.
 
 ## Universal Block Modifier Options
 
-- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
-- Ignore Owner: Should this block ignore its owner, meaning any functionality it has will not work for the owner?
+- Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
+- Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
 
 ## Accepted Modules
 

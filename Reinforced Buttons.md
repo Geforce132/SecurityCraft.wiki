@@ -6,7 +6,7 @@ The reinforced buttons can only be activated by their owner or players on the al
 
 ## Accepted Modules
 
-- Adding an allowlist module to a Reinforced Stone Button will allow listed players to activate it.
+- module.securitycraft.reinforced_stone_button.whitelist_module.description
 
 ## Properties
 

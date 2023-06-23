@@ -1,4 +1,4 @@
-The alarm will emit a siren sound effect and flash red whenever it is powered by redstone, and in 2-second intervals after that (modifiable in the config file).
+The alarm will emit a siren sound effect and flash red whenever it is powered by redstone, and in 2-second intervals after that. The interval is modifiable in the Alarm's options.
 
 ## Recipe
 
@@ -6,9 +6,9 @@ The alarm will emit a siren sound effect and flash red whenever it is powered by
 
 ## Universal Block Modifier Options
 
-- Range: How many blocks away can the alarm sound be heard?
-- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
-- Reset Cooldown: Should the cooldown between alarm sounds be reset when the alarm is powered on, meaning the sound is always played immediately?
+- How many blocks away can the alarm sound be heard? (Default of 17, with a range from 0 to 100)
+- Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
+- Should the cooldown between alarm sounds be reset when the alarm is powered on, meaning the sound is always played immediately? (Default of Yes)
 
 ## Accepted Modules
 

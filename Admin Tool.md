@@ -1,4 +1,4 @@
-The admin tool's main purpose is to display information about a SecurityCraft block. It will show the owner's UUID and name, and other information, like passcodes and any inserted modules.
+The admin tool's main purpose is to display information about a SecurityCraft block. It will show the owner's UUID and name, and other information, like inserted modules.
 
 ## Recipe
 

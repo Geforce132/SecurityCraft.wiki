@@ -6,10 +6,10 @@ The Keypad Door acts like a Keypad combined with a Reinforced Iron Door, where a
 
 ## Universal Block Modifier Options
 
-- Message: Does this keypad door send a message upon activation (when using allowlist/denylist modules)?
-- Signal length: How long should the door stay open? (In Ticks, 20 ticks = 1 second. Set to 0 to have the door stay open)
-- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
-- Cooldown: How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module)
+- Does this keypad door send a message upon activation (when using allowlist/denylist modules)? (Default of Yes)
+- How long should the door stay open? (In ticks, 20 ticks = 1 second. Set to 0 to have the door stay open) (Default of 60, with a range from 0 to 400)
+- Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
+- How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module) (Default of 100, with a range from 20 to 400)
 
 ## Accepted Modules
 
@@ -21,5 +21,5 @@ The Keypad Door acts like a Keypad combined with a Reinforced Iron Door, where a
 ## Properties
 
 - Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
-- Password protected: This block can only be used if a password set by the owner is correctly entered.
+- Passcode protected: This block can only be used if a passcode set by the owner is correctly entered.
 - Lockable: This block can be locked with a Sonic Security System.

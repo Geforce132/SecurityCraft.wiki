@@ -6,7 +6,7 @@ The Sonic Security System, inspired by the similarly-named device in the game "M
 
 ## Universal Block Modifier Options
 
-- Time active: How long should the sonic security system unlock blocks/give off a redstone signal after hearing the correct tune? (In ticks, 20 ticks = 1 second)
+- How long should the sonic security system unlock blocks/give off a redstone signal after hearing the correct tune? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 5 to 400)
 
 ## Accepted Modules
 

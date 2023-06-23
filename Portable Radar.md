@@ -1,4 +1,4 @@
-The portable radar will send the owner a chat message whenever a player is inside of the radar's detection radius (modifiable in the config file). You can name the portable radar by rightclicking on it with a named name-tag.
+The portable radar will send the owner a chat message whenever a player is inside of the radar's detection radius (modifiable in the config file).
 
 ## Recipe
 
@@ -6,11 +6,11 @@ The portable radar will send the owner a chat message whenever a player is insid
 
 ## Universal Block Modifier Options
 
-- Search radius: The radius the radar searches in.
-- Search delay: The rate at which the radar searches at. sec.
-- Repeat message: Should the radar repeat the message as long as someone is in its radius?
-- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
-- Ignore Owner: Should this block ignore its owner, meaning any functionality it has will not work for the owner?
+- The radius the radar searches in. (Default of 25.0, with a range from 1.0 to 50.0)
+- The rate at which the radar searches at. (Default of 4, with a range from 4 to 10)
+- Should the radar repeat the message as long as someone is in its radius? (Default of Yes)
+- Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
+- Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
 
 ## Accepted Modules
 

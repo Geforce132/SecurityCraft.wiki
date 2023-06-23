@@ -1,4 +1,4 @@
-The allowlist module usually removes player(s) from a block's effect or password-checking.
+The allowlist module usually removes player(s) from a block's effect or passcode-checking.
 
 ## Recipe
 

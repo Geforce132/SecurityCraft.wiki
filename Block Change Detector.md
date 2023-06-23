@@ -6,10 +6,10 @@ The Block Change Detector detects players breaking and/or placing blocks in its 
 
 ## Universal Block Modifier Options
 
-- Signal length: How long should the redstone signal after detecting a block change be? (In ticks, 20 ticks = 1 second)
-- Detection radius: How far away should the detector be able to detect block changes by players?
-- Disabled: Should this block be disabled, making it no longer work until it is enabled again?
-- Ignore Owner: Should this block ignore its owner, meaning any functionality it has will not work for the owner?
+- How long should the redstone signal after detecting a block change be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 5 to 400)
+- How far away should the detector be able to detect block changes by players? (Default of 5, with a range from 1 to 15)
+- Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
+- Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
 
 ## Accepted Modules
 

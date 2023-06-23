@@ -6,11 +6,12 @@ The Secret Sign works like a vanilla sign, with the slight difference that only 
 
 ## Universal Block Modifier Options
 
-- Secret: Should the text of the secret sign only be visible to the owner and players on the allowlist?
+- Should the text on the front of the secret sign only be visible to the owner and players on the allowlist? (Default of Yes)
+- Should the text on the back of the secret sign only be visible to the owner and players on the allowlist? (Default of Yes)
 
 ## Accepted Modules
 
-- Adding an allowlist module to a Secret Sign will allow listed players to interact with, and view the text on it.
+- module.securitycraft.secret_sign.whitelist_module.description
 
 ## Properties
 

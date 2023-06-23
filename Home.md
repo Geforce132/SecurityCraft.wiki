@@ -1,6 +1,6 @@
 # SecurityCraft Wiki
 
-This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.6 for Minecraft 1.19.3, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
+This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.7-beta1 for Minecraft 1.20.1, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
 All the information in this wiki can also be found in the ingame SecurityCraft Manual. You can get it by crafting a book together with iron bars. Do note, that it may visualize some information (like recipes) better than this wiki.
 
 ## Pages
@@ -33,21 +33,23 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Intelligent Munitions System|Intelligent Munitions System]]
 - [[Inventory Scanner|Inventory Scanner]]
 - [[Key Panel|Key Panel]]
+- [[Keycard Holder|Keycard Holder]]
 - [[Keycard Reader|Keycard Reader]]
 - [[Keycards|Keycards]]
 - [[Keypad|Keypad]]
 - [[Keypad Door|Keypad Door]]
+- [[Keypad Trapdoor|Keypad Trapdoor]]
 - [[Laser Block|Laser Block]]
 - [[Limited Use Keycard|Limited Use Keycard]]
 - [[Mine|Mine]]
 - [[Mine Remote Access Tool|Mine Remote Access Tool]]
 - [[Motion-Activated Light|Motion-Activated Light]]
 - [[Panic Button|Panic Button]]
-- [[Password-protected Barrel|Password-protected Barrel]]
-- [[Password-protected Blast Furnace|Password-protected Blast Furnace]]
-- [[Password-protected Chest|Password-protected Chest]]
-- [[Password-protected Furnace|Password-protected Furnace]]
-- [[Password-protected Smoker|Password-protected Smoker]]
+- [[Passcode-protected Barrel|Passcode-protected Barrel]]
+- [[Passcode-protected Blast Furnace|Passcode-protected Blast Furnace]]
+- [[Passcode-protected Chest|Passcode-protected Chest]]
+- [[Passcode-protected Furnace|Passcode-protected Furnace]]
+- [[Passcode-protected Smoker|Passcode-protected Smoker]]
 - [[Portable Radar|Portable Radar]]
 - [[Portable Tune Player|Portable Tune Player]]
 - [[Projector|Projector]]
@@ -55,6 +57,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Redstone Module|Redstone Module]]
 - [[Reinforced Blocks|Reinforced Blocks]]
 - [[Reinforced Buttons|Reinforced Buttons]]
+- [[Reinforced Chiseled Bookshelf|Reinforced Chiseled Bookshelf]]
 - [[Reinforced Door|Reinforced Door]]
 - [[Reinforced Hopper|Reinforced Hopper]]
 - [[Reinforced Iron Trapdoor|Reinforced Iron Trapdoor]]
@@ -63,6 +66,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Retinal Scanner|Retinal Scanner]]
 - [[Rift Stabilizer|Rift Stabilizer]]
 - [[Scanner Door|Scanner Door]]
+- [[Secret Hanging Signs|Secret Hanging Signs]]
 - [[Secret Signs|Secret Signs]]
 - [[Security Camera|Security Camera]]
 - [[SecurityCraft Manual|SecurityCraft Manual]]
