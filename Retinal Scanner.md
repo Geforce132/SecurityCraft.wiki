@@ -8,7 +8,7 @@ The retinal scanner emits a 15-block redstone signal when its owner hovers the c
 
 - Can this scanner be activated by NPC mobs that look at it? (Default of No)
 - Does this scanner send a message upon activation? (Default of Yes)
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 5 to 400)
+- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 0 to 400)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - From at most how many blocks away is it possible to activate this block? (Default of 5.0, with a range from 0.1 to 25.0)
 

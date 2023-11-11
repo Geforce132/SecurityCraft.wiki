@@ -1,6 +1,6 @@
 # SecurityCraft Wiki
 
-This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.7-beta1 for Minecraft 1.20.1, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
+This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.8 for Minecraft 1.20.1, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
 All the information in this wiki can also be found in the ingame SecurityCraft Manual. You can get it by crafting a book together with iron bars. Do note, that it may visualize some information (like recipes) better than this wiki.
 
 ## Pages
@@ -27,6 +27,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Electrified Iron Fence Gate|Electrified Iron Fence Gate]]
 - [[Fake Lava Bucket|Fake Lava Bucket]]
 - [[Fake Water Bucket|Fake Water Bucket]]
+- [[Floor Trap|Floor Trap]]
 - [[Frame|Frame]]
 - [[Furnace Mine|Furnace Mine]]
 - [[Harming Module|Harming Module]]
@@ -34,12 +35,14 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Inventory Scanner|Inventory Scanner]]
 - [[Key Panel|Key Panel]]
 - [[Keycard Holder|Keycard Holder]]
+- [[Keycard Lock|Keycard Lock]]
 - [[Keycard Reader|Keycard Reader]]
 - [[Keycards|Keycards]]
 - [[Keypad|Keypad]]
 - [[Keypad Door|Keypad Door]]
 - [[Keypad Trapdoor|Keypad Trapdoor]]
 - [[Laser Block|Laser Block]]
+- [[Lens|Lens]]
 - [[Limited Use Keycard|Limited Use Keycard]]
 - [[Mine|Mine]]
 - [[Mine Remote Access Tool|Mine Remote Access Tool]]
@@ -66,6 +69,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Retinal Scanner|Retinal Scanner]]
 - [[Rift Stabilizer|Rift Stabilizer]]
 - [[Scanner Door|Scanner Door]]
+- [[Scanner Trapdoor|Scanner Trapdoor]]
 - [[Secret Hanging Signs|Secret Hanging Signs]]
 - [[Secret Signs|Secret Signs]]
 - [[Security Camera|Security Camera]]

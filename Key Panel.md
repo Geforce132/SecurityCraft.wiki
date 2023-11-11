@@ -8,7 +8,7 @@ The key panel can be placed down for a smaller, waterloggable version of the key
 
 - Should the key panel remain active and unlocked? (Default of No)
 - Does this key panel send a message upon activation (when using allowlist/denylist modules)? (Default of Yes)
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 5 to 400)
+- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 0 to 400)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module) (Default of 100, with a range from 20 to 400)
 
