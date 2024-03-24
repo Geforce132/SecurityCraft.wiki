@@ -1,6 +1,6 @@
 # SecurityCraft Wiki
 
-This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.8 for Minecraft 1.20.1, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
+This wiki is generated from the mod's ingame manual. While it was created using SecurityCraft v1.9.9 for Minecraft 1.20.4, most of the content applies to the mod in other Minecraft versions, or other versions of SecurityCraft.  
 All the information in this wiki can also be found in the ingame SecurityCraft Manual. You can get it by crafting a book together with iron bars. Do note, that it may visualize some information (like recipes) better than this wiki.
 
 ## Pages
@@ -62,6 +62,7 @@ All the information in this wiki can also be found in the ingame SecurityCraft M
 - [[Reinforced Buttons|Reinforced Buttons]]
 - [[Reinforced Chiseled Bookshelf|Reinforced Chiseled Bookshelf]]
 - [[Reinforced Door|Reinforced Door]]
+- [[Reinforced Fence Gates|Reinforced Fence Gates]]
 - [[Reinforced Hopper|Reinforced Hopper]]
 - [[Reinforced Iron Trapdoor|Reinforced Iron Trapdoor]]
 - [[Reinforced Lever|Reinforced Lever]]

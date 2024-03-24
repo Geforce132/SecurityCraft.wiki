@@ -7,7 +7,7 @@ The floor trap is a block that will disappear for a short amount of time when a 
 ## Universal Block Modifier Options
 
 - Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
-- Which entities can trigger this trap? (Default of Players only)
+- Which entities can trigger this block? (Default of Players only)
 - Should this trap disappear instantly if it has a smart module and a trap next to it disappears? (Default of Yes)
 - How many ticks it takes until the block disappears (20 ticks = 1 second) (Default of 5, with a range from 0 to 200)
 - How many ticks it takes until the block reappears (20 ticks = 1 second) (Default of 20, with a range from 5 to 200)

@@ -6,8 +6,8 @@ The keycard reader emits a 15-block redstone signal if you insert a keycard that
 
 ## Universal Block Modifier Options
 
-- Does this keycard reader send a message upon activation (when using allowlist/denylist modules)? (Default of Yes)
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 0 to 400)
+- Does this block send a message upon activation when the player is added to the denylist? (Default of Yes)
+- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second. Set to 0 to toggle the signal) (Default of 60, with a range from 0 to 400)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 
 ## Accepted Modules

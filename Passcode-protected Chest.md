@@ -6,7 +6,8 @@ Place down a Chest and rightclick it with a Key Panel.
 
 ## Universal Block Modifier Options
 
-- Does this chest send a message upon activation (when using allowlist/denylist modules)? (Default of Yes)
+- Does this block send a message upon activation when the player is added to the allowlist? (Default of No)
+- Does this block send a message upon activation when the player is added to the denylist? (Default of Yes)
 - How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module) (Default of 100, with a range from 20 to 400)
 
 ## Accepted Modules

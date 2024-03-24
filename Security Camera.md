@@ -10,11 +10,13 @@ The security camera allows you to view the nearby area from its position. Simply
 - Should the camera rotate? (Default of Yes)
 - Custom, static angle (Default of 0.0, with a range from 1.55 to -1.55)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
+- The opacity of the lens' color. (Default of 100, with a range from 0 to 255)
 
 ## Accepted Modules
 
 - Adding the redstone module to a camera lets the camera emit a 15-block redstone signal when enabled.
 - Adding the allowlist module to a camera will allow listed players to access the camera.
+- Adding the smart module to a camera will allow the owner to set a default viewing direction by the press of a button. This is the direction that a player will look towards, when they start viewing a camera.
 
 ## Properties
 

@@ -11,7 +11,7 @@ The Secret Sign works like a vanilla sign, with the slight difference that only 
 
 ## Accepted Modules
 
-- module.securitycraft.secret_sign.whitelist_module.description
+- Adding an allowlist module to a secret sign will allow listed players to interact with, and view the text on it.
 
 ## Properties
 

@@ -4,6 +4,11 @@ The mine explodes when stepped on by any entity other than creepers, cats, and o
 
 ![Recipe](resources/mine.png)
 
+## Universal Block Modifier Options
+
+- Which entities can trigger this block? (Default of Hostile mobs and players)
+- Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
+
 ## Properties
 
 - Explosive: This block is able to be remotely detonated, and may be able to be activated/deactivated, using the Mine Remote Access Tool.

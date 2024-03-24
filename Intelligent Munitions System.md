@@ -9,6 +9,7 @@ The I.M.S., or Intelligent Munitions System, is a refillable mine holding up to 
 - How many blocks away can the I.M.S. detect potential targets from? (Default of 15, with a range from 1 to 30)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
+- Which entities can trigger this block? (Default of Hostile mobs and players)
 
 ## Accepted Modules
 

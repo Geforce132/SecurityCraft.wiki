@@ -6,8 +6,8 @@ The keycard lock is a miniature keycard reader. It can only read cards, and can 
 
 ## Universal Block Modifier Options
 
-- Does this keycard lock send a message upon activation (when using allowlist/denylist modules)? (Default of Yes)
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 60, with a range from 0 to 400)
+- Does this block send a message upon activation when the player is added to the denylist? (Default of Yes)
+- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second. Set to 0 to toggle the signal) (Default of 60, with a range from 0 to 400)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - Does this keycard lock allow only the exact keycard level, or also every level above that one? (Default of Yes)
 

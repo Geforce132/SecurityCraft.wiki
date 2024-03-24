@@ -8,6 +8,7 @@ Claymores explode one second after a mob or player walks within 5 blocks in fron
 
 - From how many blocks can the claymore be tripped from? (Default of 5, with a range from 1 to 10)
 - Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
+- Which entities can trigger this block? (Default of Hostile mobs and players)
 
 ## Properties
 

@@ -8,7 +8,7 @@ The laser block is used by putting two of them within five blocks of each other.
 
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
-- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second) (Default of 50, with a range from 0 to 400)
+- How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second. Set to 0 to toggle the signal) (Default of 50, with a range from 0 to 400)
 
 ## Accepted Modules
 
