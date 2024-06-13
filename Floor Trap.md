@@ -14,10 +14,10 @@ The floor trap is a block that will disappear for a short amount of time when a 
 
 ## Accepted Modules
 
-- Adding a disguise module to a Floor Trap will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
+- Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 - Adding an allowlist module to a Floor Trap will allow listed players to walk over the block without triggering the trap.
 - Adding a smart module to a Floor Trap will make it disappear when a floor trap belonging to the same player next to it disappears.
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

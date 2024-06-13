@@ -6,4 +6,4 @@ Block Pocket Walls are used to build the Block Pocket. More info on the Block Po
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

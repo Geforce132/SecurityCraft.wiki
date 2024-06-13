@@ -11,6 +11,7 @@ The portable radar will send the owner a chat message whenever a player is insid
 - Should the radar repeat the message as long as someone is in its radius? (Default of Yes)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - Should this block ignore its owner, meaning any functionality it has will not work for the owner? (Default of Yes)
+- Should this block ignore players and entities that are invisible? (Default of No)
 
 ## Accepted Modules
 
@@ -19,4 +20,4 @@ The portable radar will send the owner a chat message whenever a player is insid
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

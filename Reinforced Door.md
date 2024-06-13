@@ -6,4 +6,4 @@ The reinforced iron door is the same as the vanilla iron door, except it is unbr
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

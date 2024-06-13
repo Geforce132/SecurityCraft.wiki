@@ -16,4 +16,4 @@ The alarm will emit a siren sound effect and flash red whenever it is powered by
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

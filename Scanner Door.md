@@ -10,6 +10,7 @@ The Scanner Door acts like a Retinal Scanner combined with a Reinforced Iron Doo
 - How long should the door stay open? (In Ticks, 20 ticks = 1 second. Set to 0 to have the door stay open) (Default of 0, with a range from 0 to 400)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - From at most how many blocks away is it possible to activate this block? (Default of 5.0, with a range from 0.1 to 25.0)
+- Should this block ignore players and entities that are invisible? (Default of No)
 
 ## Accepted Modules
 
@@ -17,6 +18,6 @@ The Scanner Door acts like a Retinal Scanner combined with a Reinforced Iron Doo
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
 - View activated: This block can be activated by hovering over it with your cursor while in block-breaking range.
 - Lockable: This block can be locked with a Sonic Security System.

@@ -11,6 +11,7 @@ The security camera allows you to view the nearby area from its position. Simply
 - Custom, static angle (Default of 0.0, with a range from 1.55 to -1.55)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - The opacity of the lens' color. (Default of 100, with a range from 0 to 255)
+- How fast moving around while viewing the camera is. (Default of 2.0, with a range from 0.0 to 20.0)
 
 ## Accepted Modules
 
@@ -20,4 +21,4 @@ The security camera allows you to view the nearby area from its position. Simply
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.

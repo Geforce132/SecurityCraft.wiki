@@ -6,8 +6,8 @@ The key panel can be placed down for a smaller, waterloggable version of the key
 
 ## Universal Block Modifier Options
 
-- Does this block send a message upon activation when the player is added to the allowlist? (Default of No)
-- Does this block send a message upon activation when the player is added to the denylist? (Default of Yes)
+- Does a message get sent upon activation when the player is added to the allowlist? (Default of No)
+- Does a message get sent upon activation when the player is added to the denylist? (Default of Yes)
 - How long should the redstone signal upon successful activation be? (In ticks, 20 ticks = 1 second. Set to 0 to toggle the signal) (Default of 60, with a range from 0 to 400)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - How long can players not enter a passcode after an incorrect code has been entered? (In Ticks, 20 ticks = 1 second; requires Smart Module) (Default of 100, with a range from 20 to 400)
@@ -21,6 +21,6 @@ The key panel can be placed down for a smaller, waterloggable version of the key
 
 ## Properties
 
-- Ownable: This block is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
-- Passcode protected: This block can only be used if a passcode set by the owner is correctly entered.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Passcode protected: This can only be used if a passcode set by the owner is correctly entered.
 - Lockable: This block can be locked with a Sonic Security System.
