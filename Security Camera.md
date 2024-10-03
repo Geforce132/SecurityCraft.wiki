@@ -18,6 +18,7 @@ The security camera allows you to view the nearby area from its position. Simply
 - Adding the redstone module to a camera lets the camera emit a 15-block redstone signal when enabled.
 - Adding the allowlist module to a camera will allow listed players to access the camera.
 - Adding the smart module to a camera will allow the owner to set a default viewing direction by the press of a button. This is the direction that a player will look towards, when they start viewing a camera.
+- Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 
 ## Properties
 

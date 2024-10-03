@@ -15,6 +15,7 @@ The Scanner Trapdoor acts like a Retinal Scanner combined with a Reinforced Trap
 ## Accepted Modules
 
 - Adding an allowlist module to a scanner trapdoor will allow players to use the scanner trapdoor even if they aren't the player who placed down the block.
+- Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 
 ## Properties
 

@@ -7,6 +7,7 @@ Any reinforced block can be crafted as follows, if not otherwise specified in th
 ## Accepted Modules
 
 - Adding an allowlist module to a reinforced hopper will allow listed players to access the hopper's contents.
+- Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 
 ## Properties
 

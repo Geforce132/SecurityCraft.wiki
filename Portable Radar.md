@@ -6,7 +6,7 @@ The portable radar will send the owner a chat message whenever a player is insid
 
 ## Universal Block Modifier Options
 
-- The radius the radar searches in. (Default of 25.0, with a range from 1.0 to 50.0)
+- The radius the radar searches in. (Default of 25, with a range from 1 to 50)
 - The rate at which the radar searches at. (Default of 4, with a range from 4 to 10)
 - Should the radar repeat the message as long as someone is in its radius? (Default of Yes)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
@@ -17,6 +17,7 @@ The portable radar will send the owner a chat message whenever a player is insid
 
 - Adding a redstone module to a portable radar will cause the radar to emit a redstone signal whenever a player is within range.
 - Adding an allowlist module to a portable radar will remove listed players from the radar's search.
+- Adding a denylist module to a portable radar will make the radar only look out for players on the list.
 
 ## Properties
 

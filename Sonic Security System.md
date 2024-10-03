@@ -12,6 +12,7 @@ The Sonic Security System, inspired by the similarly-named device in the game "M
 
 - Adding an allowlist module to a sonic security system will allow listed players to save the system's tune onto a portable tune player, as well as listen to the tune in the system's GUI.
 - Adding a redstone module to a sonic security system lets the system emit a redstone signal when the correct tune was played.
+- Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 
 ## Properties
 

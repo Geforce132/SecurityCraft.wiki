@@ -6,7 +6,7 @@ The motion-activated light will emit a light, similar to a redstone lamp, when a
 
 ## Universal Block Modifier Options
 
-- How far will the light detect an entity? (Default of 5.0, with a range from 5.0 to 20.0)
+- How far will the light detect an entity? (Default of 5, with a range from 5 to 20)
 - Should this block be disabled, making it no longer work until it is enabled again? (Default of No)
 - Should this block ignore players and entities that are invisible? (Default of No)
 

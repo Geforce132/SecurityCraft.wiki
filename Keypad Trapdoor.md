@@ -18,6 +18,7 @@ Place down a Reinforced Iron Trapdoor and rightclick it with a Key Panel.
 - Adding a denylist module to a keypad trapdoor will ban listed players from interacting with the block.
 - Adding a smart module to a block that requires a passcode will result in a cooldown being applied after an incorrect code has been entered. During that time, no new code can be entered.
 - Adding a harming module to a block that requires a passcode will result in the player getting damaged, if they enter an incorrect code.
+- Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 
 ## Properties
 
