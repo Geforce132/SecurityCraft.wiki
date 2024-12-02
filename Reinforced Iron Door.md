@@ -2,7 +2,7 @@ The reinforced iron door is the same as the vanilla iron door, except it is unbr
 
 ## Recipe
 
-![Recipe](resources/reinforced_door.png)
+![Recipe](resources/reinforced_iron_door.png)
 
 ## Properties
 
