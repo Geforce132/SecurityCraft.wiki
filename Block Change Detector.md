@@ -20,5 +20,5 @@ The Block Change Detector detects players breaking and/or placing blocks in its 
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.
 - Lockable: This block can be locked with a Sonic Security System.

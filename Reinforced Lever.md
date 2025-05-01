@@ -10,4 +10,4 @@ The Reinforced Lever can only be activated by its owner or players on the allowl
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

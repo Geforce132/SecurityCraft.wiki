@@ -1,4 +1,4 @@
-Reinforced blocks are unbreakable building blocks with vanilla equivalents. Only the person who placed them down can destroy them using the universal block remover.
+Reinforced blocks are unbreakable building blocks with vanilla equivalents. Only the person who placed them down can destroy them.
 
 ## Recipe
 
@@ -6,4 +6,4 @@ Any reinforced block can be crafted as follows, if not otherwise specified in th
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

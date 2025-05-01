@@ -18,4 +18,4 @@ The protecto, inspired by the enemy from the game "Megaman: Battle Network 2" ma
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

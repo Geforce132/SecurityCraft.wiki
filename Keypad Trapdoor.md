@@ -22,6 +22,6 @@ Place down a Reinforced Iron Trapdoor and rightclick it with a Key Panel.
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.
 - Passcode protected: This can only be used if a passcode set by the owner is correctly entered.
 - Lockable: This block can be locked with a Sonic Security System.

@@ -17,4 +17,4 @@ The cage trap will spawn a 'cage' around any player who touches it, except for t
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

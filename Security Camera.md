@@ -22,4 +22,4 @@ The security camera allows you to view the nearby area from its position. Simply
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

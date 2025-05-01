@@ -19,5 +19,5 @@ The security sea boat is a chest boat with a Passcode-protected Chest. Anyone wh
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.
 - Passcode protected: This can only be used if a passcode set by the owner is correctly entered.

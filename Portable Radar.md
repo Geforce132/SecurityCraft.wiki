@@ -22,4 +22,4 @@ The portable radar will send the owner a chat message whenever a player is insid
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

@@ -10,4 +10,4 @@ The reinforced buttons can only be activated by their owner or players on the al
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.

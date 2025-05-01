@@ -19,6 +19,6 @@ The Scanner Trapdoor acts like a Retinal Scanner combined with a Reinforced Trap
 
 ## Properties
 
-- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down using the Universal Block Remover.
+- Ownable: This is resistant to explosions, and can only be broken by the player who placed it down.
 - View activated: This block can be activated by hovering over it with your cursor while in block-breaking range.
 - Lockable: This block can be locked with a Sonic Security System.
