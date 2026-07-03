@@ -16,6 +16,7 @@ The username logger will log any player's name within 3 blocks when it is powere
 
 - Adding a disguise module to a block will cause the texture & model of it to change to the texture & model of the block that is added to the disguise module.
 - Adding an allowlist module to a Username Logger will prevent the listed players from being logged, as well as allow them to access the list of logged players.
+- Adding a smart module to a Username Logger will prevent the block from creating multiple entries for the same player by updating existing entries instead.
 
 ## Properties
 

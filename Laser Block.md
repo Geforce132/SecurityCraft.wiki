@@ -1,4 +1,4 @@
-The laser block is used by putting two of them within five blocks of each other. When the blocks are placed correctly, a laser should form between them.
+The laser block is used by putting two of them within five blocks of each other. When the blocks are placed correctly, a laser should form between them. When a player who is not the owner or allowlisted walks into such a laser, different actions will be performed based on what modules are installed in the laser blocks.
 
 ## Recipe
 

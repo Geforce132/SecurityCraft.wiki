@@ -1,4 +1,4 @@
-The mine explodes when stepped on by any entity other than creepers, cats, and ocelots. Rightclicking the mine while holding wire cutters will defuse the mine and allow you to break it. Rightclicking with flint and steel equipped will re-enable it.
+The mine explodes when stepped on by any entity. Rightclicking the mine while holding wire cutters will defuse the mine and allow you to break it. Rightclicking with flint and steel equipped will re-enable it.
 
 ## Recipe
 

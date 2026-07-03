@@ -1,4 +1,4 @@
-The inventory scanner is used by placing two scanners a block apart, facing each other. When placed correctly, a laser field should appear between them. Once they are placed, right-click either scanner to add prohibited items that should be detected. When a player walks between the scanners while carrying a prohibited item, different actions will be performed based on what modules are installed in the scanners.
+The inventory scanner is used by placing two scanners at most 2 blocks apart, facing each other. When placed correctly, a laser field should appear between them. Once they are placed, right-click either scanner to add prohibited items that should be detected. When a player walks between the scanners while carrying a prohibited item, different actions will be performed based on what modules are installed in the scanners.
 
 ## Recipe
 

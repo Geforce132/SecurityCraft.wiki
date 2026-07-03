@@ -1,4 +1,4 @@
-The keypad is used by placing the keypad, rightclicking it, and setting a numerical passcode. Once the keycode is set, rightclicking the keypad will allow you to enter the code. If it's correct, the keypad will emit redstone power for three seconds.
+The keypad emits a redstone signal if a correct passcode is entered. Rightclicking a keypad after placing it down allows setting a numerical passcode. Once the passcode is set, rightclicking the keypad will allow you to enter the code.
 
 ## Recipe
 

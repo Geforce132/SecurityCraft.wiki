@@ -1,4 +1,4 @@
-The retinal scanner emits a 15-block redstone signal when its owner hovers the cursor over it from any visible angle within breaking distance.
+The retinal scanner emits a redstone signal when its owner hovers the cursor over it from any visible angle within breaking distance.
 
 ## Recipe
 
